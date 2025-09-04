@@ -1,0 +1,1 @@
+Reemplaza las imágenes en esta carpeta.
